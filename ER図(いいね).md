@@ -20,7 +20,7 @@ string timestamp
 
 ```mermaid
 classDiagram
-model <|-- Like: cool
-model <|-- Article: cool
-admin <|-- Like: cool
-admin <|-- Article: cool
+model <|-- Like: 
+model <|-- Article: 
+admin <|-- Like: 
+admin <|-- Article: 
